@@ -1,0 +1,1 @@
+Developed a responsive game store website using HTML, CSS, and JavaScript. The site features a login page, an "Add to Cart" button with a buy pop-up, and a dedicated cart page, all within a clean and interactive layou
